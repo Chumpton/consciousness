@@ -1,0 +1,126 @@
+/* The fixed display container taking up the right side */
+.narrative-display {
+    position: absolute;
+    top: 60px;
+    /* Below header */
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    /* Fill the 40% parent container */
+    display: flex;
+    align-items: center;
+    /* Vertically center the content */
+    justify-content: flex-start;
+    padding: 2rem 4rem 2rem 2rem;
+    /* Right padding makes room for index rail */
+    pointer-events: none;
+    /* Let scroll pass through */
+    box-sizing: border-box;
+}
+
+.active-chapter {
+    width: 100%;
+    max-width: 600px;
+    background: rgba(0, 0, 0, 0.4);
+    /* Slight backing */
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    pointer-events: auto;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.chapter-id {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    color: white;
+}
+
+.chapter-sub {
+    font-size: 1rem;
+    color: var(--color-primary);
+    opacity: 0.8;
+    margin-bottom: 2rem;
+}
+
+.chapter-sub::before {
+    content: "";
+}
+
+.label {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--color-dim);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.1em;
+}
+
+.blueprint-box,
+.tech-desc,
+.visual-state,
+.citation-box {
+    margin-bottom: 2rem;
+}
+
+.blueprint-text {
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.desc-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.9);
+    white-space: pre-wrap;
+}
+
+/* Blinking cursor effect for 'typing' feel */
+.has-cursor::after {
+    content: "|";
+    animation: blink 1s infinite;
+    color: var(--color-primary);
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.visual-text {
+    font-size: 0.8rem;
+    color: #aaa;
+    border-left: 2px solid var(--color-dim);
+    padding-left: 1rem;
+}
+
+.citation-text {
+    font-size: 0.7rem;
+    color: var(--color-dim);
+    font-style: italic;
+}

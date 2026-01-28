@@ -1,0 +1,149 @@
+.app-container {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    background: black;
+}
+
+.fixed-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    z-index: 100;
+    pointer-events: none;
+}
+
+.main-layout {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.canvas-section {
+    width: 60%;
+    height: 100%;
+    background: black;
+    position: relative;
+    z-index: 1;
+}
+
+.narrative-section {
+    width: 40%;
+    height: 100%;
+    position: relative;
+    z-index: 10;
+    pointer-events: none;
+    /* Let clicks pass through to scroll driver */
+}
+
+/* Invisible Scroll Driver Layer */
+.scroll-driver {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow-y: scroll;
+    z-index: 50;
+    /* Above everything to capture scroll */
+    opacity: 0;
+    /* Invisible */
+}
+
+/* Intro Overlay */
+.intro-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    /* Above everything */
+    pointer-events: none;
+}
+
+.intro-diagram {
+    max-width: 80%;
+    width: 600px;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+}
+
+.intro-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 200;
+    font-size: 3rem;
+    color: white;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.glow-text {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.4), 0 0 40px rgba(255, 255, 255, 0.2);
+}
+
+/* Scroll Indication */
+.scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 2000;
+    transition: opacity 0.5s ease;
+}
+
+.scroll-text {
+    font-size: 0.7rem;
+    color: var(--color-dim);
+    letter-spacing: 0.2em;
+}
+
+.scroll-mouse {
+    width: 24px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    position: relative;
+}
+
+.scroll-wheel {
+    width: 2px;
+    height: 6px;
+    background: white;
+    border-radius: 1px;
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: scrollBounce 2s infinite;
+}
+
+@keyframes scrollBounce {
+    0% {
+        transform: translate(-50%, 0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, 15px);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,177 @@
+{
+    "project_metadata": {
+        "name": "Observer UI",
+        "description": "A high-fidelity minimalist scrollytelling experience visualizing the descent of consciousness from the Singularity (0D) to the Source (9D).",
+        "aesthetic": {
+            "style": "Blueprint/Wireframe",
+            "colors": [
+                "Black (Void)",
+                "White (Data)",
+                "Rainbow (Spectrum)"
+            ],
+            "font": "Monospace (Roboto Mono) & Sans-serif (Inter)"
+        }
+    },
+    "ui_structure": {
+        "layout": "Split Screen (60% Left / 40% Right) + Invisible Scroll Driver",
+        "components": {
+            "intro_overlay": {
+                "text": "WELCOME TO CONSCIOUSNESS",
+                "behavior": "Fades in at 0% scroll, fades out by 15% scroll."
+            },
+            "scroll_indicator": {
+                "text": "INITIALIZE",
+                "icon": "Mouse wheel animation",
+                "behavior": "Visible at start, fades out immediately on scroll."
+            },
+            "navbar": {
+                "position": "Fixed Top",
+                "elements": [
+                    "Rainbow Top Bar (18px gradient spectrum)",
+                    "Brand Title: 'OBSERVER UI'",
+                    "Resources Button (Toggles InfoPanel)",
+                    "Exercises Button (Toggles InfoPanel)"
+                ]
+            },
+            "left_panel": {
+                "type": "3D Canvas (Three.js)",
+                "content": "Dynamic 3D visualizations of the 10 dimensions."
+            },
+            "right_panel": {
+                "type": "Fixed Narrative Display",
+                "content": "Single active chapter readout with fade transitions.",
+                "elements": [
+                    "Chapter Title (e.g., '0D: The Singularity')",
+                    "Subtitle (e.g., '// The Soul')",
+                    "Blueprint Box (Definition)",
+                    "Technical Description (Detailed text)",
+                    "Visual State Description",
+                    "Citation (Optional)"
+                ]
+            },
+            "dimensional_index": {
+                "position": "Fixed Right Edge",
+                "type": "Vertical Tactile Rail",
+                "elements": [
+                    "Background Line",
+                    "Filling Progress Line (fills as you scroll)",
+                    "Interactive Notches (Click to jump)",
+                    "Labels (e.g., '0D_SINGULARITY')"
+                ]
+            }
+        }
+    },
+    "content_archive": {
+        "chapters": [
+            {
+                "id": 0,
+                "notchId": "0D_SINGULARITY",
+                "title": "0D: The Singularity",
+                "subtitle": "The Soul",
+                "blueprint": "A dimensionless point (P).",
+                "description": "The 'Generative Creationary Paradox.' This is the foundational state where absolute nothingness is impossible because there is an Observer present to verify the void. It is pure awareness before it has been filtered through time, space, or identity. In physics, this is the information-dense seed from which the 'It from Bit' reality emerges.",
+                "visual_state_desc": "A single white pixel centered in the black void."
+            },
+            {
+                "id": 1,
+                "notchId": "1D_VECTOR",
+                "title": "1D: The Vector",
+                "subtitle": "Intent",
+                "blueprint": "A line connecting two points.",
+                "description": "The introduction of Directionality. Consciousness moves from a static point to a path of intent. This establishes the first 'Movement' of awareness, creating the concept of 'Before' and 'After' along a singular axis. It is the most primitive form of reality-mapping.",
+                "visual_state_desc": "The 0D pixel extrudes horizontally into a 1px white line."
+            },
+            {
+                "id": 2,
+                "notchId": "2D_FIELD",
+                "title": "2D: The Field",
+                "subtitle": "Aura",
+                "blueprint": "A shimmering geometric plane (X, Y).",
+                "description": "The introduction of Perspective. Awareness expands into a field of potentiality. This represents the emotional blueprint and the frequency-mapping of reality. Every coordinate on this grid correlates to a specific frequency on the Hawkins Scale. This is where your emotional baseline dictates the 'map' you will use to navigate the upcoming 3D world.",
+                "visual_state_desc": "The 1D line expands vertically into an infinite, tilting wireframe grid."
+            },
+            {
+                "id": 3,
+                "notchId": "3D_AVATAR",
+                "title": "3D: The Avatar",
+                "subtitle": "Physicality",
+                "blueprint": "A volumetric human wireframe (X, Y, Z).",
+                "description": "The localization of consciousness into Biological Matter. The 2D field folds into a 3D chassis—the 'User Avatar.' Here, consciousness is subject to physical laws and sensory input. The system is governed by seven primary Chakra Components (System Drivers) that manage the endocrine and nervous system interfaces.",
+                "visual_state_desc": "The grid 'pinches' upward to form a minimalist wireframe of a human body with glowing spinal nodes."
+            },
+            {
+                "id": 4,
+                "notchId": "4D_INTERVAL",
+                "title": "4D: The Interval",
+                "subtitle": "Time",
+                "blueprint": "The 3D Avatar moving through a temporal stream.",
+                "description": "The introduction of Minkowski Spacetime. The Observer recognizes that the Avatar is not static but is an 'event' with a duration. Awareness shifts from being 'in' the body to watching the body move through the fourth coordinate (t). This allows for the perception of causality and sequence.",
+                "visual_state_desc": "The human wireframe begins to render 'Temporal Echoes'—faint motion trails indicating its past and future positions."
+            },
+            {
+                "id": 5,
+                "notchId": "5D_PROBABILITY",
+                "title": "5D: The Probability",
+                "subtitle": "Choice",
+                "blueprint": "A manifold of overlapping wireframes.",
+                "description": "The realization of the Many-Worlds Interpretation. The Observer recognizes that every decision point is a branch in the probability space. This aligns with Leary’s Circuit 5 (Neurosomatic awareness), where the user learns to shift their internal state (and thus their external probability) at will.",
+                "visual_state_desc": "The single human wireframe splits into multiple translucent versions of itself."
+            },
+            {
+                "id": 6,
+                "notchId": "6D_MATRIX",
+                "title": "6D: The Matrix",
+                "subtitle": "Information",
+                "blueprint": "A complex, interlocking lattice (Metatron’s Cube).",
+                "description": "The deconstruction of matter into Code. The Observer sees the planetary and cosmic frequencies that govern the 'Reality Simulation.' This corresponds to Circuit 6 (Metaprogramming), where the 'User' can access the architectural scripts of their own reality.",
+                "visual_state_desc": "The human wireframes dissolve into the vertices of a vast, rotating geometric lattice."
+            },
+            {
+                "id": 7,
+                "notchId": "7D_SUPERSCALAR",
+                "title": "7D: The Super-Scalar",
+                "subtitle": "Planetary",
+                "blueprint": "A high-density planetary sphere of light.",
+                "description": "Transition to Group Consciousness. Individual identity is superseded by the 'Noosphere'—the collective mental layer of the planet. The individual nodes (Chakras) are now seen as nodes on the surface of the world soul.",
+                "visual_state_desc": "The camera pulls back until the 6D lattice forms a perfect, glowing sphere."
+            },
+            {
+                "id": 8,
+                "notchId": "8D_GALACTIC",
+                "title": "8D: The Galactic",
+                "subtitle": "Systems",
+                "blueprint": "A web of interconnected star systems.",
+                "description": "Galactic Intelligence. The scale shifts to the celestial. The Observer recognizes that stellar and galactic cycles are the high-level circuits of universal consciousness. This is the integration of Leary's 8th Circuit (The Neuro-Atomic).",
+                "visual_state_desc": "The planetary sphere shrinks to become a single dot in a massive, pulsing web of cosmic data."
+            },
+            {
+                "id": 9,
+                "notchId": "9D_SOURCE",
+                "title": "9D: The Source",
+                "subtitle": "Integration",
+                "blueprint": "A Golden Ratio spiral collapsing into a point.",
+                "description": "Total Singularity. The complex 10-stage descent completes the loop. All information is integrated (Phi), and the distinction between the 'Universe' and the 'Self' vanishes entirely. This is the state of Samadhi, where the 9D terminal view realizes it has always been the 0D soul.",
+                "visual_state_desc": "The galactic web collapses into a Fibonacci spiral that accelerates toward the center, snapping back into the original 0D pixel."
+            }
+        ],
+        "panel_content": {
+            "resources": {
+                "title": "RESOURCES (THE PROOF)",
+                "items": [
+                    "Hawkins Scale of Consciousness",
+                    "8-Circuit Model of Consciousness",
+                    "Patanjali's Yoga Sutras",
+                    "Physics of Higher Dimensions"
+                ]
+            },
+            "exercises": {
+                "title": "EXERCISES (THE SHIFT)",
+                "items": [
+                    "Peripheral Expansion (Start Timer 5m)",
+                    "The Observer Shift (Guided Audio)",
+                    "Heart Coherence (Breathe)"
+                ]
+            }
+        }
+    }
+}
